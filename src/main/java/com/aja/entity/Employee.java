@@ -25,6 +25,7 @@ public class Employee {
 	private String firstName;
 	private String lastName;
 	private String email;
+	private String number;
 	
 	@Column(name="is_deleted")
 	private boolean isDeleted;
